@@ -1,0 +1,13 @@
+<resources>
+    <color name="primary_purple">#7950D8</color>
+    <color name="electric_purple">#9566F5</color>
+    <color name="lavender">#C5ACFF</color>
+    <color name="light_lavender">#EEE6FF</color>
+    <color name="background_light">#F8F6FF</color>
+    <color name="background_dark">#100D20</color>
+    <color name="surface_dark">#201936</color>
+    <color name="card_dark">#2A2144</color>
+    <color name="pink_accent">#F3B8D7</color>
+    <color name="mint_accent">#A6E6D1</color>
+    <color name="blue_accent">#A9C8FF</color>
+</resources>

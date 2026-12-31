@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FOCUSLY</string>
+    <string name="tagline">Focus Today. A Brighter You.</string>
+    <string name="notification_channel_timer">Focus Timer</string>
+    <string name="notification_channel_timer_desc">Live Pomodoro countdown and break notifications</string>
+    <string name="notification_channel_reminders">Study Reminders</string>
+    <string name="notification_channel_reminders_desc">Daily gentle study goals and exam countdown reminders</string>
+    <string name="notification_channel_music">Focus Music</string>
+    <string name="notification_channel_music_desc">Background audio playback controls</string>
+</resources>

@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer soft glass focus ring -->
+    <path
+        android:pathData="M54,28 A26,26 0 1,1 53.9,28 Z"
+        android:fillColor="#22FFFFFF"
+        android:strokeColor="#AAFFFFFF"
+        android:strokeWidth="2.8" />
+    <!-- Glowing four-point sparkle representing clarity and AI focus -->
+    <path
+        android:pathData="M54,36 C54,46 58,50 68,54 C58,58 54,62 54,72 C54,62 50,58 40,54 C50,50 54,46 54,36 Z"
+        android:fillColor="#FFFFFFFF" />
+    <!-- Tiny orbiting pastel star -->
+    <path
+        android:pathData="M69,36 C69,39 70.5,40.5 73.5,41.5 C70.5,42.5 69,44 69,47 C69,44 67.5,42.5 64.5,41.5 C67.5,40.5 69,39 69,36 Z"
+        android:fillColor="#FFA6E6D1" />
+    <!-- Subtle inner lavender accent dot -->
+    <path
+        android:pathData="M39,66a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0"
+        android:fillColor="#FFF3B8D7" />
+</vector>
